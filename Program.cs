@@ -22,7 +22,8 @@ app.MapGet("/", () =>
     var data = new Dictionary<string, object>
     {
         ["name"] = "dotnet-webapi-example",
-        ["message"] = "It works on my machine!"
+        ["message"] = "It works on my machine!",
+        ["timestamp"] = DateTime.UtcNow
     };
     return Results.Ok(data);
 });
